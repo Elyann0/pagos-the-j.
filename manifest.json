@@ -1,0 +1,16 @@
+{
+  "name": "SISTEMA THE J. Pagos y asociados",
+  "short_name": "THE J",
+  "description": "Cobros, deudas y transportes de alquiler de motos con opción a compra.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "lang": "es",
+  "background_color": "#f6f2ff",
+  "theme_color": "#5b21b6",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
