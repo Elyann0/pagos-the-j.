@@ -1,13 +1,13 @@
 /* SISTEMA THE J. — service worker: la app abre sin conexión.
    Estrategia: responde al instante con lo guardado y, en segundo plano,
    revisa si hay una versión nueva para la próxima vez que se abra. */
-var V = 'thej-v8';
+var V = 'thej-v9';
 var CORE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(
     caches.open(V)
-      .then(function (c) { return c.addAll(CORE); })
+      .then(function (c) { return Promise.all(CORE.map(function (u) { return c.add(u).catch(function () {}); })); })
       .then(function () { return self.skipWaiting(); })
   );
 });
